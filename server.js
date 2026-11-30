@@ -1,3 +1,4 @@
+
 const express = require('express');
 const fs = require('fs');
 const path = require('path');
@@ -559,7 +560,7 @@ body {
 
   background:
     #000
-    url('/8B5AE0DF-45B3-4244-A904-F2ABFA489704.png?v=20261015')
+    url('/B252A473-1948-4232-B623-3D30F2A601D9.png?v=20261130')
     center center /
     100% 100%
     no-repeat;
@@ -828,3 +829,4 @@ app.listen(
     );
   }
 );
+
